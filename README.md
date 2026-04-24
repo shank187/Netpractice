@@ -125,17 +125,6 @@ For the 42 submission:
 2. Include **only one README.md** file explaining your understanding, challenges, and solutions.
 3. Commit and push to your repository:
 
-   ```bash
-   ```
-
-git add README.md your_config.json
-git commit -m "NetPractice project complete"
-git push
-
-```
-
----
-
 ## ✅ Evaluation Preparation Tips
 
 During the evaluation:
@@ -157,4 +146,4 @@ NetPractice is all about logic — not memorization. Understand **how data flows
 **Author:** Aymane El Bour  | **Login:** Aelbour
 **Project:** NetPractice - 42 Network  
 **Completed:** All 3 levels in under 6 minutes
-```
+
